@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ARQV30 Enhanced - Interface Arqueológica</title>
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/main.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/components.css') }}">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-content">
+            <a href="/" class="logo">
+                <div class="logo-icon">🔬</div>
+                <div class="logo-text">
+                    <div class="logo-title">ARQV30 Enhanced</div>
+                    <div class="logo-subtitle">Interface Arqueológica</div>
+                </div>
+            </a>
+            
+            <nav class="header-nav">
+                <a href="/" class="nav-link">
+                    <i class="fas fa-home"></i>
+                    Início
+                </a>
+                <a href="/archaeological" class="nav-link active">
+                    <i class="fas fa-search"></i>
+                    Arqueológica
+                </a>
+                <a href="/forensic" class="nav-link">
+                    <i class="fas fa-microscope"></i>
+                    Forense
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <div class="container">
+            <!-- Hero Section -->
+            <section class="hero">
+                <div class="hero-content">
+                    <div class="hero-badge">
+                        <i class="fas fa-search"></i>
+                        <span>Análise Arqueológica Avançada</span>
+                    </div>
+                    
+                    <h1 class="hero-title">
+                        Interface
+                        <span class="hero-gradient">Arqueológica</span>
+                    </h1>
+                    
+                    <p class="hero-subtitle">
+                        Escavação profunda de dados comportamentais e análise estrutural de mercado
+                    </p>
+                </div>
+            </section>
+
+            <!-- Interface específica será adicionada aqui -->
+            <section class="main-card">
+                <div class="card-header">
+                    <h2 class="card-title">
+                        <i class="fas fa-search"></i>
+                        Análise Arqueológica em Desenvolvimento
+                    </h2>
+                    <p class="card-subtitle">
+                        Interface especializada para escavação de dados comportamentais
+                    </p>
+                </div>
+                
+                <div class="card-body">
+                    <div class="alert alert-info">
+                        <i class="fas fa-info-circle"></i>
+                        Interface arqueológica em desenvolvimento. Retorne à <a href="/" style="color: var(--brand-primary); font-weight: 600;">página principal</a> para análises completas.
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Scripts -->
+    <script src="{{ url_for('static', filename='js/analysis.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/api-config.js') }}"></script>
+</body>
+</html>
